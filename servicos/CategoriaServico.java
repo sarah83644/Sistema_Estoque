@@ -1,13 +1,12 @@
 package servicos;
-
 import java.util.ArrayList;
-import modelo.Categoria.Categorias;
+import modelo.Categorias;
 
 public class CategoriaServico {
     private ArrayList<String> categorias;
 
     public CategoriaServico() {
-        this.categorias = Categorias().getCategorias();
+        this.categorias = new Categorias().getCategorias();
     }
 
     public void cadastrar(String nome) {

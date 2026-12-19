@@ -3,7 +3,7 @@ package modelo;
 import java.util.ArrayList;
 
 public class Categorias {
-    private ArrayList<String> categorias = new ArrayList<String>(nome);
+    private ArrayList<String> categorias = new ArrayList<String>();
 
     public Categorias() {
         this.categorias.add("Alimentos");
